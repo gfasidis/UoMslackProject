@@ -59,7 +59,7 @@ public abstract class MailClass {
 	public static void subscribeMail(ArrayList<String> to, String courseTitle, Post aPost){
 		  
 		 final String from= "johntokis97@gmail.com";  
-		 final String password= "john123456789";
+		 final String password= "";
 		  
 		 Properties props = new Properties();    
          props.put("mail.smtp.host", "smtp.gmail.com");    
